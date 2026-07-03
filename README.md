@@ -1,3 +1,11 @@
+TS reads PDF images, for non portuguese speakers just translate, but i doubt you will ever have to use that 
+
+
+
+
+
+
+
 # OCR de PDFs (MTR / SINIR)
 
 Ferramenta de linha de comando, em Python, para extrair texto e campos
@@ -127,16 +135,3 @@ if ($data['success']) {
 }
 ```
 
-## Extensão futura
-
-O pacote foi organizado para permitir suporte a outros tipos de documento
-além do MTR:
-
-- Novos campos podem ser adicionados em `ocr/parser.py`, seguindo o mesmo
-  padrão (`ExtractedFields` + regex/labels).
-- O pipeline de imagem (`image_processor.py`) e o OCR (`text_extractor.py`)
-  são genéricos e não dependem do tipo de documento.
-- Para suportar tipos de documento diferentes com campos muito distintos,
-  o ideal é criar múltiplas estratégias de parsing (ex.:
-  `parse_fields_mtr`, `parse_fields_nota_fiscal`) e selecioná-las por
-  parâmetro, mantendo `parse_fields` como um "parser genérico" padrão.
